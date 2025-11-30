@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gallery Exhibit</title>
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #114e51; /* dark teal */
+      font-family: "Cormorant Garamond", serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #f07b3f; /* accent */
+    }
+
+    h1 {
+      margin-top: 120px;
+      font-size: 40px;
+      color: #f07b3f;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: #0b3a3c;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 12px 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 20;
+    }
+
+    nav a {
+      color: #f5f5f5;
+      text-decoration: none;
+      margin: 0 25px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f07b3f;
+    }
+
+    .gallery {
+      width: 90%;
+      max-width: 1400px;
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .gallery-row {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .art-piece {
+      background: #0b3a3c;
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+      transition: 0.4s;
+    }
+
+    .art-piece:hover {
+      transform: scale(1.05);
+      box-shadow: 0px 8px 30px rgba(0,0,0,0.5);
+    }
+
+    /* Portraits */
+    .portrait {
+      width: 250px;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    /* Landscapes */
+    .landscape {
+      width: 500px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    /* HEADER / BANNER ART */
+    .header-art {
+      width: 100%;
+      max-width: 1200px;
+      height: 350px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#">Gallery</a>
+    <a href="#">About</a>
+  </nav>
+
+  <h1>Art Exhibition</h1>
+
+  <div class="gallery">
+
+    <!-- HEADER BANNER -->
+    <img class="header-art" src="https://i.pinimg.com/736x/a2/b1/29/a2b129a301ab6dd6b00b1fbaa7e76bc9.jpg" alt="Gallery Banner">
+
+    <!-- 3 PORTRAIT ARTWORKS -->
+    <div class="gallery-row">
+      <div class="art-piece">
+        <img class="portrait" src="https://i.pinimg.com/736x/51/42/f4/5142f43b195de480388c1dcee0a90b37.jpg" alt="Portrait 1">
+      </div>
+
+      <div class="art-piece">
+        <img class="portrait" src="https://i.pinimg.com/736x/82/63/a2/8263a2abdc39ff41565e0584cf0f31ae.jpg" alt="Portrait 2">
+      </div>
+
+      <div class="art-piece">
+        <img class="portrait" src="https://i.pinimg.com/736x/e3/a8/1e/e3a81e9a0f536ddbe6bd792d8e7cc6cd.jpg" alt="Portrait 3">
+      </div>
+    </div>
+
+    <!-- 2 LANDSCAPE ARTWORKS -->
+    <div class="gallery-row">
+      <div class="art-piece">
+        <img class="landscape" src="https://i.pinimg.com/736x/12/e7/40/12e740c927cfef1d113258ee4dfc6908.jpg" alt="Landscape 1">
+      </div>
+
+      <div class="art-piece">
+        <img class="landscape" src="https://i.pinimg.com/736x/f5/ab/17/f5ab17d5cde2160e7292a8e90dfb8453.jpg" alt="Landscape 2">
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
